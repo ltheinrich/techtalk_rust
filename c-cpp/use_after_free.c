@@ -15,7 +15,7 @@ int *create_array(int len, int mul)
 
 int main()
 {
-    int *arr1 = create_array(10, 10);
-    int *arr2 = create_array(10, 2);
-    printf("%d\n", arr1[9]); // 18
+    int *arr1 = create_array(100, 10);
+    int *arr2 = create_array(100, 2);
+    printf("%d\n", arr1[90]); // 180
 }
