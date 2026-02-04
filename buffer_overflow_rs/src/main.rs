@@ -40,5 +40,5 @@ fn strcmp(left: &[u8], right: &[u8]) -> bool {
 }
 
 fn strtoc(s: &str) -> Vec<u8> {
-    CString::from_str(s).unwrap().as_bytes().to_vec()
+    CString::from_str(s).unwrap().as_bytes_with_nul().to_vec()
 }
